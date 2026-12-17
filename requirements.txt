@@ -1,0 +1,9 @@
+# Tested with Python 3.11 and these versions.
+torch==2.12.1
+numpy==2.3.5
+scikit-learn==1.7.2
+networkx==3.6.1
+schedulefree==1.4.1
+matplotlib==3.10.9
+ipykernel==7.3.0
+nbconvert==7.17.1
